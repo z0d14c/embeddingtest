@@ -1,0 +1,9 @@
+# 401(k) Retirement Plans
+
+A 401(k) is a tax-advantaged retirement savings plan commonly offered by employers in the United States. Employees can contribute a portion of their salary into the account through payroll deductions. These contributions are typically invested in mutual funds, index funds, or target-date funds selected from a plan menu.
+
+Traditional 401(k) contributions are made with pre-tax income, which reduces taxable income in the year the contribution is made. Taxes are then paid when funds are withdrawn during retirement. Some plans also offer a Roth 401(k) option, where contributions are made with after-tax income but qualified withdrawals in retirement are tax-free.
+
+Employers often provide matching contributions as an incentive for employees to save. A typical structure might match 50% or 100% of employee contributions up to a certain percentage of salary. Employer matching is effectively additional compensation and can significantly increase the long-term value of the account.
+
+Funds in a 401(k) grow tax-deferred over time. Withdrawals before age 59½ generally incur both income taxes and an early withdrawal penalty, although certain exceptions exist. Upon reaching retirement age, individuals can begin withdrawing funds to support their living expenses.

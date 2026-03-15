@@ -1,0 +1,9 @@
+# Oil Futures Markets
+
+Oil futures are standardized financial contracts that obligate the buyer to purchase, and the seller to deliver, a specific quantity of crude oil at a predetermined price on a future date. These contracts are primarily traded on commodities exchanges such as the New York Mercantile Exchange (NYMEX). The most widely referenced benchmark is West Texas Intermediate (WTI) crude.
+
+Futures markets were originally developed to help producers and consumers manage price risk. Oil companies, airlines, and refineries use futures contracts to hedge against fluctuations in crude oil prices. By locking in prices in advance, businesses can better plan operating costs and protect themselves from sudden market volatility.
+
+In addition to hedgers, oil futures markets attract speculators who attempt to profit from changes in oil prices. These participants do not necessarily intend to take delivery of physical oil. Instead, they buy and sell contracts based on expectations about supply, demand, geopolitical developments, and economic conditions.
+
+Oil futures prices are influenced by many factors, including global production levels, OPEC policy decisions, economic growth, and geopolitical tensions in oil-producing regions. Because crude oil is a foundational energy resource, movements in oil futures prices can affect transportation costs, inflation, and the broader global economy.
